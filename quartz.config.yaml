@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: en-US
+  locale: ja-JP
   baseUrl: broqen-star.github.io/portfolio_quartz
   ignorePatterns:
     - private
@@ -16,8 +16,14 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header:
+        name: Noto Sans JP
+        weights: [400, 700]
+        includeItalic: false
+      body:
+        name: Noto Sans JP
+        weights: [400, 700]
+        includeItalic: false
       code: IBM Plex Mono
     colors:
       lightMode:
